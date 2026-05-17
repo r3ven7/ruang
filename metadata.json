@@ -1,0 +1,6 @@
+{
+  "name": "Interactive Room",
+  "description": "An interactive web app where a character can walk around a room and interact with objects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
